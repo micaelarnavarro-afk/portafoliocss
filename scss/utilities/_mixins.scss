@@ -1,0 +1,29 @@
+
+@use "variables" as *;
+/* MIXIN PARA BOTONES */
+@mixin boton($fondo, $texto, $espaciado: 10px) {
+    background-color: $fondo;
+    color: $texto;
+    padding: $espaciado;
+    border-radius: $radio-borde;
+    font-family: $fuente-titulos;
+    text-decoration: none;
+    display: inline-block;
+    transition: all $transicion-normal;
+    &:hover {
+        transform: translateY(-3px);
+    }
+}
+/* MIXIN PARA RESPONSIVE */
+@mixin responsive($ancho) {
+    @media (max-width: $ancho) {
+        @content;
+    }
+}
+/* MIXIN PARA FLEXBOX */
+@mixin flex-center($direccion: row, $espacio: center) {
+    display: flex;
+    flex-direction: $direccion;
+    align-items: center;
+    justify-content: $espacio;
+}

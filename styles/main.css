@@ -1,0 +1,518 @@
+@charset "UTF-8";
+/* COLORES */
+/* TIPOGRAFIAS */
+/* TAMAÑOS */
+/* ESPACIADOS */
+/* BORDES */
+/* TRANSICIONES */
+/* MIXIN PARA BOTONES */
+/* MIXIN PARA RESPONSIVE */
+/* MIXIN PARA FLEXBOX */
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ESTRUCTURA GENERAL */
+body {
+  background-color: #F4F7F9;
+}
+
+main {
+  background-color: #F4F7F9;
+  padding: 40px 20px;
+}
+
+/* TIPOGRAFÍA GENERAL */
+body {
+  font-family: "Abel", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2F4858;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #33658A;
+}
+
+p {
+  font-family: "Abel", sans-serif;
+  font-size: 18px;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* ESTILOS GENERALES DE TARJETAS */
+.contacto-card, .servicio-card, .proyecto-detalle, .sobre-mi-card, .proyecto-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE4E9;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(47, 72, 88, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contacto-card:hover, .servicio-card:hover, .proyecto-detalle:hover, .sobre-mi-card:hover, .proyecto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(47, 72, 88, 0.15);
+}
+
+/* Tarjetas de proyectos */
+.proyecto-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  height: 100%;
+  min-height: 260px;
+  padding: 25px;
+  background-color: #F4F7F9;
+}
+.proyecto-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: #2F4858;
+}
+.proyecto-card p {
+  font-size: 16px;
+}
+
+/* Tarjetas sobre mi */
+.sobre-mi-card {
+  padding: 30px;
+  margin: 0;
+}
+.sobre-mi-card h2 {
+  margin-bottom: 18px;
+  text-align: center;
+}
+.sobre-mi-card p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Tarjetas de proyectos */
+.proyecto-detalle {
+  min-height: 280px;
+  overflow: hidden;
+}
+.proyecto-detalle .card-body {
+  padding: 30px;
+}
+.proyecto-detalle .card-title {
+  font-family: "Poppins", sans-serif;
+  color: #2F4858;
+  margin-bottom: 20px;
+}
+.proyecto-detalle .card-text {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Tarjetas de servicios */
+.servicio-card {
+  min-height: 240px;
+}
+.servicio-card .card-body {
+  padding: 28px;
+}
+.servicio-card .card-title {
+  color: #2F4858;
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+.servicio-card .card-text {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Tarjetas de contacto */
+.contacto-card .card-body {
+  padding: 30px;
+}
+.contacto-card .card-title {
+  color: #2F4858;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 18px;
+}
+.contacto-card .card-text {
+  font-size: 17px;
+  line-height: 1.7;
+}
+.contacto-card a {
+  color: #33658A;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.contacto-card a:hover {
+  color: #F6AE2D;
+  text-decoration: underline;
+}
+
+/* Enlaces de proyectos */
+.proyecto-enlace {
+  display: inline-block;
+  margin-top: auto;
+  padding: 9px 14px;
+  border: 2px solid #33658A;
+  border-radius: 8px;
+  background-color: #33658A;
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.proyecto-enlace:hover {
+  background-color: #2F4858;
+  border-color: #2F4858;
+  transform: translateY(-2px);
+}
+
+/* Tarjetas generales de Bootstrap */
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE4E9;
+  border-radius: 8px;
+  margin: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(47, 72, 88, 0.15);
+}
+.card .card-title {
+  color: #33658A;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+header {
+  background-color: #2F4858;
+  padding: 20px;
+  text-align: center;
+}
+header .navbar .navbar-brand {
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  transition: color 0.3s ease;
+}
+header .navbar .navbar-brand:hover, header .navbar .navbar-brand:focus {
+  color: #F6AE2D;
+}
+header .navbar .nav-link {
+  color: #FFFFFF;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+header .navbar .nav-link:hover, header .navbar .nav-link:focus {
+  color: #F6AE2D;
+}
+header .navbar .nav-link:focus,
+header .navbar .navbar-brand:focus {
+  outline: 2px solid #F6AE2D;
+  outline-offset: 3px;
+}
+header .navbar .nav-link:active {
+  color: #FFFFFF;
+  background-color: #33658A;
+}
+
+/* Footer */
+footer {
+  background-color: #33658A;
+  padding: 20px;
+  text-align: center;
+}
+footer p {
+  color: #FFFFFF;
+  font-size: 16px;
+}
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+footer li {
+  display: inline-block;
+  margin: 0 10px;
+}
+footer a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+footer a:hover, footer a:focus {
+  color: #F6AE2D;
+}
+
+/* Hero */
+.hero {
+  max-width: none;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  grid-template-areas: "imagen" "contenido";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 30px;
+}
+.hero .hero-imagen {
+  grid-area: imagen;
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+.hero .hero-imagen img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.hero .hero-imagen .boton-contactar {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+}
+.hero .hero-contenido {
+  grid-area: contenido;
+  text-align: center;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  animation: entradaSuave 0.8s ease-out both;
+}
+
+/* Boton */
+.boton-contactar {
+  background-color: #F6AE2D;
+  color: #33658A;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+.boton-contactar:hover {
+  transform: translateY(-3px);
+}
+.boton-contactar {
+  margin-top: 15px;
+  font-size: 10px;
+  font-weight: 600;
+}
+.boton-contactar:hover {
+  background-color: #33658A;
+  color: #FFFFFF;
+}
+.boton-contactar:focus {
+  outline: 3px solid #F6AE2D;
+  outline-offset: 3px;
+}
+
+/* Proyectos destacados */
+.proyectos-destacados {
+  max-width: 1100px;
+  margin: 50px auto 20px;
+  padding: 30px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+}
+.proyectos-destacados h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.proyectos-descripcion {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* Enlaces de proyectos */
+.proyecto-enlace {
+  background-color: #33658A;
+  color: #FFFFFF;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+.proyecto-enlace:hover {
+  transform: translateY(-3px);
+}
+.proyecto-enlace {
+  margin-top: auto;
+  font-size: 14px;
+  border: 2px solid #33658A;
+}
+.proyecto-enlace:hover {
+  background-color: #2F4858;
+  border-color: #2F4858;
+}
+
+/* Carrusel */
+.galeria {
+  max-width: 1100px;
+  margin: 50px auto;
+}
+.galeria h2 {
+  margin-bottom: 25px;
+  color: #2F4858;
+}
+.galeria .carousel-inner {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(47, 72, 88, 0.15);
+}
+.galeria .carousel-item img {
+  width: 100%;
+  height: 380px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+/* Animacion */
+@keyframes entradaSuave {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  50% {
+    opacity: 0.6;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Estados interactivos */
+button {
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a:hover {
+  cursor: pointer;
+}
+a:focus-visible {
+  outline: 3px solid #F6AE2D;
+  outline-offset: 3px;
+}
+a:active {
+  transform: scale(0.98);
+}
+
+button:hover {
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 3px solid #F6AE2D;
+  outline-offset: 3px;
+}
+button:active {
+  transform: scale(0.98);
+}
+
+/* Adaptacion responsive */
+@media (max-width: 1023px) {
+  .proyectos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .proyectos-destacados {
+    padding: 20px;
+  }
+}
+@media (max-width: 900px) {
+  .sobre-mi-contenido {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    grid-template-areas: "imagen" "contenido";
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .galeria .carousel-item img {
+    height: 220px;
+  }
+  .navbar .navbar-brand {
+    font-size: 18px;
+  }
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+  .proyectos-destacados {
+    margin-top: 30px;
+    padding: 16px;
+  }
+  .sobre-mi-contenido {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 0 10px;
+  }
+  .sobre-mi-card,
+  .proyecto-detalle .card-body,
+  .servicio-card .card-body,
+  .contacto-card .card-body {
+    padding: 22px;
+  }
+}
+/* Adaptacion a escritorio */
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-areas: "imagen contenido";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+  .proyectos-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .proyectos-destacados {
+    padding: 30px;
+  }
+}
+/* Sobre mí */
+.sobre-mi-contenido {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 40px auto;
+  align-items: stretch;
+}
+
+/* Páginas de proyectos y servicios */
+.proyectos-pagina,
+.servicios-pagina {
+  max-width: 1100px;
+}

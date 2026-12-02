@@ -1,0 +1,37 @@
+@use "../utilities/variables" as *;
+/* Header */
+header {
+    background-color: $color-encabezados;
+    padding: $espaciado-medio;
+    text-align: center;
+    .navbar {
+        .navbar-brand {
+            color: $color-blanco;
+            font-family: $fuente-titulos;
+            transition: color $transicion-normal;
+            &:hover,
+            &:focus {
+                color: $color-resaltar;
+            }
+        }
+        .nav-link {
+            color: $color-blanco;
+            font-family: $fuente-titulos;
+            font-weight: 500;
+            transition: color $transicion-normal;
+            &:hover,
+            &:focus {
+                color: $color-resaltar;
+            }
+        }
+        .nav-link:focus,
+        .navbar-brand:focus {
+        outline: 2px solid $color-resaltar;
+        outline-offset: 3px;
+        }
+        .nav-link:active {
+        color: $color-blanco;
+        background-color: $color-h2;
+        }
+    }
+}

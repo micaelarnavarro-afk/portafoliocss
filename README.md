@@ -11,26 +11,29 @@ El sitio cuenta con una página principal y secciones adicionales para conocer m
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap
+- Animate.css
 - Git
 - GitHub
-- Bootstrap
 - Sass
 - SEO (optimización para motores de búsqueda)
 
 ## Estructura del proyecto
 
 - `index.html`: página principal del portafolio.
-- `pages/`: páginas adicionales del sitio.
-- `styles/`: archivos de estilos CSS.
-- `assets/`: imágenes y otros recursos del proyecto.
+- `pages/`: contiene las páginas adicionales del sitio.
+- `styles/`: contiene los archivos de estilos CSS.
+- `assets/`: contiene imágenes y otros recursos del proyecto.
 
 ## Cómo visualizar el proyecto
 
-**Opción 1: Desde GitHub**
+### Opción 1: Desde GitHub
 
 Ingresá al repositorio y consultá los archivos del proyecto.
 
-**Opción 2: Desde tu computadora**
+[Ver repositorio en GitHub](https://github.com/micaelarnavarro-afk/portafoliocss)
+
+### Opción 2: Desde tu computadora
 
 1. Cloná el repositorio:
 
@@ -59,4 +62,4 @@ Para organizar las modificaciones se utilizó el flujo de trabajo basado en rama
 
 ## Repositorio
 
-[Ver el repositorio en GitHub](https://github.com/micaelarnavarro-afk/portafoliocss)
+[Mi Portafolio Web - GitHub](https://github.com/micaelarnavarro-afk/portafoliocss)

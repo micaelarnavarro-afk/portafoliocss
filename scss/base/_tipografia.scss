@@ -1,0 +1,28 @@
+
+@use "../utilities/variables" as *;
+
+/* TIPOGRAFÍA GENERAL */
+body {
+    font-family: $fuente-principal;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: $fuente-titulos;
+}
+h1 {
+    font-size: $tamano-h1;
+    font-weight: 700;
+    color: $color-encabezados;
+    text-align: center;
+    margin-bottom: $espaciado-grande;
+}
+h2 {
+    font-size: $tamano-h2;
+    font-weight: 600;
+    color: $color-h2;
+}
+p {
+    font-family: $fuente-principal;
+    font-size: $tamano-texto;
+    color: $color-texto;
+    line-height: 1.6;
+}

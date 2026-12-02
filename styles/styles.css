@@ -1,11 +1,8 @@
 /* General */
-*{
+* {
     margin: 0;
     padding: 0;
-    box-sizing:border-box;
-}
-body {
-    font-family: "Abel", sans-serif;
+    box-sizing: border-box;
 }
 :root {
     --color-encabezados: #2F4858;
@@ -15,101 +12,71 @@ body {
     --color-blanco: #FFFFFF;
     --color-texto: #333333;
 }
+body {
+    font-family: "Abel", sans-serif;
+    background-color: var(--color-fondo);
+}
 /* Header */
 header {
-    background-color:var(--color-encabezados);
+    background-color: var(--color-encabezados);
     padding: 20px;
     text-align: center;
-} 
-header nav:not(.navbar) {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-header nav:not(.navbar) ul {
-    list-style-type: none;
-    display: flex;
-    gap: 30px;
-}
-header nav:not(.navbar) li {
-    display: block;
-}
-header nav:not(.navbar) a {
-    color:var(--color-blanco);
-    text-decoration: none;
-    font-family: "Poppins" , sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-}
-header nav:not(.navbar) a:hover {
-    color: var(--color-resaltar);
 }
 /* Main */
-main{
+main {
     background-color: var(--color-fondo);
     padding: 40px 20px;
 }
-h1{
-    font-family:"Poppins", sans-serif;
+h1 {
+    font-family: "Poppins", sans-serif;
     font-size: 36px;
     font-weight: 700;
     color: var(--color-encabezados);
     text-align: center;
     margin-bottom: 30px;
 }
-h2{
+h2 {
     font-family: "Poppins", sans-serif;
     font-size: 24px;
     font-weight: 600;
     color: var(--color-h2);
 }
-p{
+p {
     font-family: "Abel", sans-serif;
     font-size: 18px;
     color: var(--color-texto);
     line-height: 1.6;
 }
-/* Footer*/
-footer{
+/* Footer */
+footer {
     background-color: var(--color-h2);
     padding: 20px;
-    text-align: center
+    text-align: center;
 }
-footer p{
+footer p {
     color: var(--color-blanco);
     font-size: 16px;
 }
-footer ul{
+footer ul {
     list-style: none;
     margin: 0;
     padding: 0;
 }
-footer li{
+footer li {
     display: inline-block;
     margin: 0 10px;
 }
-footer a{
-    color:var(--color-blanco);
+footer a {
+    color: var(--color-blanco);
     text-decoration: none;
-    font-family: 'Poppins', sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 14px;
 }
-footer a:hover{
+footer a:hover,
+footer a:focus {
     color: var(--color-resaltar);
 }
-/* Section */
-section {
-    max-width: 900px;
-    margin: 0 auto;
-}
-/* Article */
-article:not(.card):not(.proyecto-card) {
-    background-color: var(--color-blanco);
-    padding: 25px;
-    margin: 20px 0;
-    border-radius: 8px;
-}
-/*Hero*/
+/* Hero */
 .hero {
     max-width: none;
     margin: 0 auto;
@@ -129,10 +96,10 @@ article:not(.card):not(.proyecto-card) {
     overflow: hidden;
 }
 .hero-imagen img {
+    display: block;
     width: 100%;
     height: 220px;
     object-fit: cover;
-    display: block;
 }
 .hero-imagen .boton-contactar {
     position: absolute;
@@ -145,33 +112,28 @@ article:not(.card):not(.proyecto-card) {
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
+    animation: entradaSuave 0.8s ease-out both;
 }
-/*Boton*/
-.boton-contactar{
-    background-color:var(--color-resaltar);
+/* Boton */
+.boton-contactar {
+    display: inline-block;
+    background-color: var(--color-resaltar);
     color: var(--color-h2);
     padding: 6px 10px;
     margin-top: 15px;
     border-radius: 6px;
     text-decoration: none;
-    font-family:'Poppins', sans-serif ;
+    font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 10px;
-    display: inline-block
 }
-.boton-contactar:hover{
+.boton-contactar:hover {
     background-color: var(--color-h2);
     color: var(--color-blanco);
 }
-.sobre-mi-contenido{
-    display: flex;
-    gap: 20px;
-    align-items: center;
-}
-.sobre-mi-contenido section{
-    background-color: var(--color-blanco);
-    padding: 20px;
-    border-radius: 8px;
+.boton-contactar:focus {
+    outline: 3px solid var(--color-resaltar);
+    outline-offset: 3px;
 }
 /* Proyectos destacados */
 .proyectos-destacados {
@@ -194,104 +156,197 @@ article:not(.card):not(.proyecto-card) {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
+    align-items: stretch;
 }
 .proyecto-card {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 15px;
+    height: 100%;
+    min-height: 260px;
     margin: 0;
-    padding: 22px;
+    padding: 25px;
     background-color: var(--color-fondo);
     border: 1px solid #DCE4E9;
-    border-radius: 8px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
 }
 .proyecto-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 16px rgba(47, 72, 88, 0.15);
+    transform: translateY(-7px);
+    border-color: var(--color-h2);
+    box-shadow: 0 10px 22px rgba(47, 72, 88, 0.18);
 }
 .proyecto-card h3 {
     font-family: "Poppins", sans-serif;
     font-size: 18px;
     color: var(--color-encabezados);
+    margin-bottom: 5px;
 }
 .proyecto-card p {
     font-size: 16px;
+    line-height: 1.6;
 }
 .proyecto-enlace {
     display: inline-block;
     margin-top: auto;
     padding: 9px 14px;
+    border: 2px solid var(--color-h2);
     border-radius: 6px;
     background-color: var(--color-h2);
     color: var(--color-blanco);
     font-family: "Poppins", sans-serif;
     font-size: 14px;
     text-decoration: none;
-    transition: background-color 0.2s ease;
+    transition: all 0.3s ease;
 }
 .proyecto-enlace:hover {
     background-color: var(--color-encabezados);
+    border-color: var(--color-encabezados);
+    transform: translateY(-2px);
 }
-/* Adaptación a pantallas medianas */
-@media (min-width: 600px) {
-    .proyectos-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .proyectos-destacados {
-        padding: 20px;
-    }
+/* Carrusel */
+.galeria {
+    max-width: 1100px;
+    margin: 50px auto;
 }
-/* Adaptación a escritorio */
-@media (min-width: 1024px) {
-    .proyectos-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .proyectos-destacados {
-        padding: 30px;
-    }
+.galeria h2 {
+    margin-bottom: 25px;
+    color: var(--color-encabezados);
 }
-/* Adaptación a celulares */
-@media (max-width: 599px) {
-    .proyectos-destacados {
-        margin-top: 30px;
-        padding: 16px;
-    }
+.galeria .carousel-inner {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(47, 72, 88, 0.15);
 }
-/* Navegación adaptable */
-header nav:not(.navbar) {
-    flex-direction: column;
-    gap: 15px;
+.galeria .carousel-item img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
 }
-header nav:not(.navbar) ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 18px;
+/* Sobre mi */
+.sobre-mi-contenido {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    align-items: stretch;
 }
-/* Adaptación a escritorio: 1024px */
-@media (min-width: 1024px) {
-    header nav:not(.navbar) {
-        flex-direction: row;
-    }
-    header nav:not(.navbar) ul {
-        gap: 30px;
-    }
-    .hero {
-        grid-template-areas: "imagen contenido";
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        align-items: center;
-    }
+.sobre-mi-card {
+    background-color: var(--color-blanco);
+    padding: 30px;
+    margin: 0;
+    border-radius: 12px;
+    border: 1px solid #DCE4E9;
+    box-shadow: 0 5px 15px rgba(47, 72, 88, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.navbar .nav-link:hover,
-.navbar .nav-link:focus {
+.sobre-mi-card h2 {
+    margin-bottom: 18px;
+    text-align: center;
+}
+.sobre-mi-card p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.sobre-mi-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(47, 72, 88, 0.15);
+}
+/* Pagina de proyectos */
+.proyectos-pagina {
+    max-width: 1100px;
+}
+.proyecto-detalle {
+    min-height: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #DCE4E9;
+    box-shadow: 0 5px 15px rgba(47, 72, 88, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.proyecto-detalle:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(47, 72, 88, 0.15);
+}
+.proyecto-detalle .card-body {
+    padding: 30px;
+}
+.proyecto-detalle .card-title {
+    font-family: "Poppins", sans-serif;
+    color: var(--color-encabezados);
+    margin-bottom: 20px;
+}
+.proyecto-detalle .card-text {
+    font-size: 17px;
+    line-height: 1.7;
+}
+/* Pagina de servicios */
+.servicios-pagina {
+    max-width: 1100px;
+}
+.servicio-card {
+    min-height: 240px;
+    border-radius: 12px;
+    border: 1px solid #DCE4E9;
+    box-shadow: 0 5px 15px rgba(47, 72, 88, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.servicio-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(47, 72, 88, 0.15);
+}
+.servicio-card .card-body {
+    padding: 28px;
+}
+.servicio-card .card-title {
+    color: var(--color-encabezados);
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+.servicio-card .card-text {
+    font-size: 17px;
+    line-height: 1.7;
+}
+/* Pagina de contacto */
+.contacto-card {
+    border-radius: 12px;
+    border: 1px solid #DCE4E9;
+    box-shadow: 0 5px 15px rgba(47, 72, 88, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contacto-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(47, 72, 88, 0.15);
+}
+.contacto-card .card-body {
+    padding: 30px;
+}
+.contacto-card .card-title {
+    color: var(--color-encabezados);
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 18px;
+}
+.contacto-card .card-text {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.contacto-card a {
+    color: var(--color-h2);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.contacto-card a:hover {
     color: var(--color-resaltar);
+    text-decoration: underline;
 }
-.navbar .nav-link:active {
-    color: var(--color-blanco);
-    background-color: var(--color-h2);
-}
-/* Menú responsive */
+/* Navegacion */
 .navbar .navbar-brand {
     color: var(--color-blanco);
     font-family: "Poppins", sans-serif;
@@ -304,12 +359,12 @@ header nav:not(.navbar) ul {
     transition: color 0.3s ease, background-color 0.3s ease;
 }
 .navbar .navbar-brand:hover,
-.navbar .nav-link:hover {
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
     color: var(--color-resaltar);
 }
 .navbar .navbar-brand:focus,
 .navbar .nav-link:focus {
-    color: var(--color-resaltar);
     outline: 2px solid var(--color-resaltar);
     outline-offset: 3px;
 }
@@ -353,26 +408,76 @@ a:active,
 button:active {
     transform: scale(0.98);
 }
-/* Botón de contacto */
-.boton-contactar:hover {
-    background-color: var(--color-h2);
-    color: var(--color-blanco);
-}
-.boton-contactar:focus {
-    outline: 3px solid var(--color-resaltar);
-    outline-offset: 3px;
-}
-/* Enlaces del pie de página */
-footer a:hover,
-footer a:focus {
-    color: var(--color-resaltar);
-}
-/* Adaptación a celulares */
-@media (max-width: 767px) {
-    .sobre-mi-contenido {
-        flex-direction: column;
+/* Animacion */
+@keyframes entradaSuave {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
     }
+    50% {
+        opacity: 0.6;
+        transform: translateY(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Adaptacion a escritorio */
+@media (min-width: 1024px) {
+    .hero {
+        grid-template-areas: "imagen contenido";
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+    }
+    .proyectos-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .proyectos-destacados {
+        padding: 30px;
+    }
+}
+/* Adaptacion a tablets */
+@media (max-width: 900px) {
+    .sobre-mi-contenido {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* Adaptacion a pantallas medianas */
+@media (min-width: 600px) and (max-width: 1023px) {
+    .proyectos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .proyectos-destacados {
+        padding: 20px;
+    }
+}
+/* Adaptacion a celulares */
+@media (max-width: 767px) {
     .navbar .navbar-brand {
         font-size: 18px;
+    }
+    .galeria .carousel-item img {
+        height: 220px;
+    }
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+    .proyectos-destacados {
+        margin-top: 30px;
+        padding: 16px;
+    }
+    .sobre-mi-contenido {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 10px;
+    }
+    .sobre-mi-card,
+    .proyecto-detalle .card-body,
+    .servicio-card .card-body,
+    .contacto-card .card-body {
+        padding: 22px;
     }
 }

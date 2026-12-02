@@ -1,0 +1,15 @@
+@use "../utilities/variables" as *;
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ESTRUCTURA GENERAL */
+body {
+    background-color: $color-fondo;
+}
+main {
+    background-color: $color-fondo;
+    padding: $espaciado-seccion $espaciado-medio;
+}
