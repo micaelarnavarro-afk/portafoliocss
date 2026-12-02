@@ -60,6 +60,9 @@ Para organizar las modificaciones se utilizó el flujo de trabajo basado en rama
 - **Pull Requests:** se utilizó un Pull Request para proponer e integrar los cambios en la rama `main`.
 - **Issues:** se pueden utilizar para registrar tareas, mejoras pendientes y posibles errores del proyecto.
 
-## Repositorio
+El proyecto se encuentra desplegado y disponible públicamente en Vercel.
 
-[Mi Portafolio Web - GitHub](https://github.com/micaelarnavarro-afk/portafoliocss)
+**Ver sitio web:** https://portafoliocss-jade.vercel.app/
+
+**Repositorio de GitHub:** https://github.com/micaelarnavarro-afk/portafoliocss
+
